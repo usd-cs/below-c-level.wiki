@@ -6,31 +6,34 @@ A text field is located in the top left corner so the user may add instructions 
 # Instruction List
 Any x86 instructions added to the list will appear below the instruction text field in the instruction list. Buttons or the simulation menu may be used for moving forward and backward through the list. Editing, deleting, and toggling a breakpoint can be accessed by right-clicking the desired instruction. Detailed information regarding an instruction appears when the mouse clicks on the specified instruction. Beginning another program or multiple programs with their own specific stack and register panes, instruction lists, and status flags is possible by creating or loading a new file. 
 
-## Buttons
+### Buttons
 To progress through the instruction list, the user may choose to use the five buttons provided at the bottom of the file or use the options in the simulation menu. 
 - The leftmost button restarts the simulation of the instructions at any point in the execution. The stack, registers, and history return to their initialized state. 
 - The next button, or "rewind" button, allows the user to step back by one instruction in the simulation. This gives the user the opportunity to identify how the execution of a specific instruction affects the program stack and registers. 
 - The "fast forward" button steps forward through the execution by one instruction. Relevant registers and the stack are updated.
 - The rightmost button runs to the end of the instruction list. It simulates the execution of the entirety of the provided code.
 
-## Right-click Menu
+### Right-click Menu
 The right-click menu can be accessed by simply right-clicking an instruction in the instruction list.
 - Editing: In order to edit an instruction, select the "Edit" option in the right-click menu. The specified instruction will appear in the text field above the instruction list, and the background color will change to blue in edit mode. To ensure the edited instruction is valid, the instruction is parsed. If invalid, an error message will appear below the text field and the background color of the text field will change to red. It remains in edit mode until a valid instruction is entered.
 - Deleting: Right-click the desired instruction to be deleted and select the "Delete" option from the menu. The instruction will be deleted from the list.
 - Toggle Breakpoint: Breakpoints may be toggled on and off in the right-click menu. If a breakpoint is toggled on, clicking the run to end button will stop the simulation at the breakpoint. Breakpoints assist in ensuring the execution of a program runs as expected and understanding how a set of instructions affect the program stack, registers, and flags. 
 
-## Tooltips
+### Instruction List Tooltips
 Detailed information describing an x86 instruction can be accessed by clicking on the desired instruction. Details such as an instruction's operation, any value(s), their sources, and the updated value's destination can be discovered here.
  
-## Multiple Tabs
+### Multiple Tabs
 New instruction lists can be created by selecting the "+" tab or loading an imported text file. Simulations of these programs remain separate and the tabs can be switched between with instruction lists, register and stack panes, and status flags that are specific to an individual program displayed. 
 
 # Register View
 The register view displays the set of x64/86 architecture registers. The most prominent registers are presented at the top of the register view to allow the user to see how the current or next instruction will affect relevant registers. In order to demonstrate how the current instruction which uses a register which hasn't been used in the past several progressions, the register which will be used is displayed at the top to show the register's previous value before altering the value stored in it.
 
-## Tooltips
+### Register View Tooltips
 The 64-bit registers of x64/86 architecture are displayed in the table, but the lower 32, 16, and 8 bits of each register are addressable. By hovering over any register, the user can see the values currently stored lower bits of each register. The stack pointer and its lower portions can be viewed in the register view as well.
 
 # Stack View
+The program stack can be viewed in the upper right-hand corner of the BCL window. 
+
+### Stack View Tooltips
 
 # Status Flags
