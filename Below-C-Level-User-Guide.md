@@ -28,12 +28,12 @@ New instruction lists can be created by selecting the "+" tab or loading an impo
 # Register View
 The register view displays the set of x64/86 architecture registers. The most prominent registers are presented at the top of the register view to allow the user to see how the current or next instruction will affect relevant registers. In order to demonstrate how the current instruction which uses a register which hasn't been used in the past several progressions, the register which will be used is displayed at the top to show the register's previous value before altering the value stored in it.
 
-### Register View Tooltips
+### Register View Tooltips ###
 The 64-bit registers of x64/86 architecture are displayed in the table, but the lower 32, 16, and 8 bits of each register are addressable. By hovering over any register, the user can see the values currently stored lower bits of each register. The stack pointer and its lower portions can be viewed in the register view as well.
 
 # Stack View
 The program stack can be viewed in the upper right-hand corner of the BCL window. 
 
-### Stack View Tooltips
+### Stack View Tooltips ###
 
 # Status Flags
