@@ -26,9 +26,11 @@ Detailed information describing an x86 instruction can be accessed by clicking o
 New instruction lists can be created by selecting the "+" tab or loading an imported text file. Simulations of these programs remain separate and the tabs can be switched between with instruction lists, register and stack panes, and status flags that are specific to an individual program displayed. 
 
 # Register View
+The register view displays the set of x64/86 architecture registers. The most prominent registers are presented at the top of the register view to allow the user to see how the current or next instruction will affect relevant registers. In order to demonstrate how the current instruction which uses a register which hasn't been used in the past several progressions, the register which will be used is displayed at the top to show the register's previous value before altering the value stored in it.
+
 ## Tooltips
+The 64-bit registers of x64/86 architecture are displayed in the table, but the lower 32, 16, and 8 bits of each register are addressable. By hovering over any register, the user can see the values currently stored lower bits of each register. The stack pointer and its lower portions can be viewed in the register view as well.
+
 # Stack View
 
 # Status Flags
-
-This will contain a quick guide to working with BCL. Some interesting elements might be an overview of each section of the window (instruction box, instruction list, "play" buttons, stack view, register view, status flags) and list of supported instructions along with a short description of each instruction.
