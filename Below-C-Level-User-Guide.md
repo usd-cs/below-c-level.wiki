@@ -37,3 +37,8 @@ The program stack can be viewed in the upper right-hand corner of the BCL window
 ### Stack View Tooltips ###
 
 # Status Flags
+The status flags indicate the results of instructions. The flags alternate between 1 and 0. 1 signifies the flag is set while 0 signifies the flag is not set.
+- SF: The sign flag is set to the most significant bit, or the sign bit, of the result. 0 indicates a positive value while 1 indicates a negative value. 
+- ZF: The zero flag is set to 1 if the result is 0. 
+- OF: The overflow flag is set if the result is too large to fit in the destination operand. Two's complement or signed arithmetic will set this flag. 
+- CF: 
