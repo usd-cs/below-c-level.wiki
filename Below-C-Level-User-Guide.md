@@ -1,16 +1,25 @@
-Below C Level, or BCL, simulates the execution of basic x86 assembly instructions. 
+Below C Level, or BCL, simulates the execution of x86 assembly instructions. 
 
 # Entering New Instructions
+A text field is located in the top left corner so the user may add instructions to the instruction list. Error checking is provided in order to ensure correct instructions are entered into the list. This feature is also provided if the user chooses to import a text file using the "Load" option in the "File" menu. The instruction is parsed and an error message appears with the given reason so the user may correct the error. 
+
 # Instruction List
-## Breakpoints 
-## Tooltips
-## Switch through multiple Options
-# Buttons
+Any x86 instructions added to the list will appear below the instruction text field in the instruction list. Buttons or the simulation menu may be used for moving forward and backward through the list. Editing, deleting, and toggling a breakpoint can be accessed by right-clicking the desired instruction. Detailed information regarding an instruction appears when the mouse hovers over the specified instruction.
+
+## Buttons
 To progress through the instruction list, the user may choose to use the five buttons provided at the bottom of the file or use the options in the simulation menu. 
 - The leftmost button restarts the simulation of the instructions at any point in the execution. The stack, registers, and history return to their initialized state. 
 - The next button, or "rewind" button, allows the user to step back by one instruction in the simulation. This provides the opportunity to identify how the execution of a specific instruction affects the program stack and registers. 
-- The "fast forward" button steps forward through the execution by one instruction as well. 
-- The rightmost button runs to the end of the instruction list. It simulates the execution of the entirety of the provided code.  
+- The "fast forward" button steps forward through the execution by one instruction. Relevant registers and the stack are updated.
+- The rightmost button runs to the end of the instruction list. It simulates the execution of the entirety of the provided code.
+
+## Right-click Menu
+The right-click menu can be accessed by simply right-clicking an instruction in the instruction list.
+- Editing: In order to edit an instruction, select the "Edit" option in the right-click menu. The specified instruction will appear in the text field above the instruction list, and the background color will change to blue in edit mode. To ensure the edited instruction is valid, the instruction is parsed. If invalid, an error message will appear below the text field and the background color of the text field will change to red. It remains in edit mode until a valid instruction is entered.
+- Deleting: Right-click the desired instruction to be deleted and select the "Delete" option from the menu. The instruction will be deleted from the list.
+- Toggle Breakpoint: Breakpoints may be toggled on and off in the right-click menu. If a breakpoint is toggled on, clicking the run to end button will stop the simulation at the breakpoint. Breakpoints assist in ensuring the execution of a program runs as expected and understanding how a set of instructions affect the program stack, registers, and flags. 
+## Tooltips
+## Switch through multiple files open at once
 
 # Register View
 ## Tooltips
