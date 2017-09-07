@@ -4,7 +4,7 @@ Below C Level, or BCL, simulates the execution of x86 assembly instructions.
 A text field is located in the top left corner so the user may add instructions to the instruction list. Error checking is provided in order to ensure correct instructions are entered into the list. This feature is also provided if the user chooses to import a text file using the "Load" option in the "File" menu. The instruction is parsed and an error message appears with the given reason so the user may correct the error. 
 
 # Instruction List
-Any x86 instructions added to the list will appear below the instruction text field in the instruction list. [Buttons](#buttonHeader) or the simulation menu may be used for moving forward and backward through the list. Editing, deleting, and toggling a breakpoint can be accessed by [right-clicking](#rightClickHeader) the desired instruction. Detailed information regarding an instruction appears when the mouse clicks on the specified instruction. Beginning another program or multiple programs with their own specific stack and register panes, instruction lists, and status flags is possible by creating or loading a new file. 
+Any x86 instructions added to the list will appear below the instruction text field in the instruction list. [Buttons](#buttonHeader) or the simulation menu may be used for moving forward and backward through the list. Editing, deleting, and toggling a breakpoint can be accessed by [right-clicking](#rightClickHeader) the desired instruction. [Detailed information](#iLTooltips) regarding an instruction appears when the mouse clicks on the specified instruction. Beginning another program or [multiple programs](#tabHeader) with their own specific stack and register panes, instruction lists, and status flags is possible by creating or loading a new file. 
 
 ### <a name="buttonHeader"></a> Buttons
 To progress through the instruction list, the user may choose to use the five buttons provided at the bottom of the file or use the options in the simulation menu. 
@@ -19,10 +19,10 @@ The right-click menu can be accessed by simply right-clicking an instruction in 
 - Deleting: Right-click the desired instruction to be deleted and select the "Delete" option from the menu. The instruction will be deleted from the list.
 - Toggle Breakpoint: Breakpoints may be toggled on and off in the right-click menu. If a breakpoint is toggled on, clicking the run to end button will stop the simulation at the breakpoint. Breakpoints assist in ensuring the execution of a program runs as expected and understanding how a set of instructions affect the program stack, registers, and flags. 
 
-### Instruction List Tooltips
+### <a name="iLTooltips"></a> Instruction List Tooltips
 Detailed information describing an x86 instruction can be accessed by clicking on the desired instruction. Details such as an instruction's operation, any value(s), their sources, and the updated value's destination can be discovered here.
  
-### Multiple Tabs
+### <a name="tabHeader"></a> Multiple Tabs
 New instruction lists can be created by selecting the "+" tab or loading an imported text file. Simulations of these programs remain separate and the tabs can be switched between with instruction lists, register and stack panes, and status flags that are specific to an individual program displayed. 
 
 # Register View
