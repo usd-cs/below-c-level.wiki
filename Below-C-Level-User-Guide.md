@@ -33,7 +33,7 @@ The register view displays the set of x64/86 architecture registers. The most pr
 The 64-bit registers of x64/86 architecture are displayed in the table, but the lower 32, 16, and 8 bits of each register are addressable. By hovering over any register, the user can see the values currently stored lower bits of each register. The stack pointer and its lower portions can be viewed in the register view as well.
 
 # <a name="stackHeader"></a> Stack View
-The program stack can be viewed in the upper right-hand corner of the BCL window. Values are pushed or popped off the top of the stack. The rsp register which is displayed in the register view, is the stack pointer and always points to the top of the stack. When values are added to the top of the stack, it grows downward. 
+The program stack can be viewed in the upper right-hand corner of the BCL window. Values are pushed on or popped off the top of the stack. The rsp register which is displayed in the register view, is the stack pointer and always points to the top of the stack. When values are added to the top of the stack, it grows downward. 
 
 The stack view is ordered by descending addresses. The start and end columns indicate the starting and ending addresses of a value. The origin column displays the instruction line of the last instruction to alter the value at the specified address.
 
