@@ -9,8 +9,9 @@ Any x86 instructions added to the list will appear below the instruction text fi
 ### <a name="buttonHeader"></a> Buttons
 To progress through the instruction list, the user may choose to use the five buttons provided at the bottom of the file or use the options in the simulation menu. 
 - The leftmost button restarts the simulation of the instructions at any point in the execution. The stack, registers, and history return to their initialized state. 
-- The next button, or "rewind" button, allows the user to step back by one instruction in the simulation. This gives the user the opportunity to identify how the execution of a specific instruction affects the program stack and registers. 
-- The "fast forward" button steps forward through the execution by one instruction. Relevant registers and the stack are updated.
+- The next button, or _rewind_ button, allows the user to step back by one instruction in the simulation. This gives the user the opportunity to identify how the execution of a specific instruction affects the program stack and registers. 
+- The _play_ button will scroll back to the current instruction when the user has scrolled to another position in the instruction list and wishes to reach the next instruction to be executed quickly.
+- The _fast forward_ button steps forward through the execution by one instruction. Relevant registers and the stack are updated.
 - The rightmost button runs to the end of the instruction list. It simulates the execution of the entirety of the provided code.
 
 ### <a name="rightClickHeader"></a> Right-click Menu
