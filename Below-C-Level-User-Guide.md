@@ -27,15 +27,15 @@ Detailed information describing an x86 instruction can be accessed by clicking o
 New instruction lists can be created by selecting the "+" tab or loading an imported text file. Simulations of these programs remain separate and the tabs can be switched between with instruction lists, register and stack panes, and status flags that are specific to an individual program displayed. 
 
 # <a name="registerHeader"></a> Register View
-The register view displays the set of x64/86 architecture registers. The most prominent registers are presented at the top of the register view to allow the user to see how the current or next instruction will affect relevant registers. In order to demonstrate how the current instruction which uses a register which hasn't been used in the past several progressions, the register which will be used is displayed at the top to show the register's previous value before altering the value stored in it. The origin of the register view refers to the last instruction line of the instruction list that used the register.
+The register view displays the set of x64/86 architecture registers. The most prominent registers are presented at the top of the register view to allow the user to see how the current or next instruction will affect relevant registers. In order to demonstrate how the current instruction which uses a register which hasn't been used in the past several progressions, the register which will be used is displayed at the top to show the register's previous value before altering the value stored in it. The origin of the register view refers to the most recent instruction line of the instruction list that used the register.
 
 ### Register View Tooltips ###
 The 64-bit registers of x64/86 architecture are displayed in the table, but the lower 32, 16, and 8 bits of each register are addressable. By hovering over any register, the user can see the values currently stored lower bits of each register. The stack pointer and its lower portions can be viewed in the register view as well.
 
 # <a name="stackHeader"></a> Stack View
-The program stack can be viewed in the upper right-hand corner of the BCL window. 
+The program stack can be viewed in the upper right-hand corner of the BCL window. Values are pushed or popped off the top of the stack. The rsp register which is displayed in the register view, is the stack pointer and always points to the top of the stack. When values are added to the top of the stack, it grows downward. 
 
-### Stack View Tooltips ###
+The stack view is ordered by descending addresses. The start and end columns indicate the starting and ending addresses of a value. The origin column displays the instruction line of the last instruction to alter the value at the specified address.
 
 # <a name="statusFlagsHeader"></a> Status Flags
 The status flags located below the register view indicate the result of the last instruction. The flags alternate between 1 and 0. 1 signifies the flag is set while 0 signifies the flag is not set.
