@@ -1,9 +1,9 @@
-Below C Level, or BCL, simulates the execution of x86 assembly instructions. 
+Below C Level, or BCL, simulates the execution of x86 assembly instructions. Features of BCL include the [instruction text field](instructionTextFieldHeader), the [instruction list](instructionListHeader), [buttons](buttonHeader), the [register view](registerHeader), the [stack view](stackHeader), and the [status flags](statusFlagsHeader).
 
-# Entering New Instructions
+# <a name="instructionTextFieldHeader"></a> Entering New Instructions
 A text field is located in the top left corner so the user may add instructions to the instruction list. Error checking is provided in order to ensure correct instructions are entered into the list. This feature is also provided if the user chooses to import a text file using the "Load" option in the "File" menu. The instruction is parsed and an error message appears with the given reason so the user may correct the error. 
 
-# Instruction List
+# <a name="instructionListHeader"></a> Instruction List
 Any x86 instructions added to the list will appear below the instruction text field in the instruction list. [Buttons](#buttonHeader) or the simulation menu may be used for moving forward and backward through the list. Editing, deleting, and toggling a breakpoint can be accessed by [right-clicking](#rightClickHeader) the desired instruction. [Detailed information](#iLTooltips) regarding an instruction appears when the mouse clicks on the specified instruction. Beginning another program or [multiple programs](#tabHeader) with their own specific stack and register panes, instruction lists, and status flags is possible by creating or loading a new file. 
 
 ### <a name="buttonHeader"></a> Buttons
@@ -25,18 +25,18 @@ Detailed information describing an x86 instruction can be accessed by clicking o
 ### <a name="tabHeader"></a> Multiple Tabs
 New instruction lists can be created by selecting the "+" tab or loading an imported text file. Simulations of these programs remain separate and the tabs can be switched between with instruction lists, register and stack panes, and status flags that are specific to an individual program displayed. 
 
-# Register View
+# <a name="registerHeader"></a> Register View
 The register view displays the set of x64/86 architecture registers. The most prominent registers are presented at the top of the register view to allow the user to see how the current or next instruction will affect relevant registers. In order to demonstrate how the current instruction which uses a register which hasn't been used in the past several progressions, the register which will be used is displayed at the top to show the register's previous value before altering the value stored in it. The origin of the register view refers to the last instruction line of the instruction list that used the register.
 
 ### Register View Tooltips ###
 The 64-bit registers of x64/86 architecture are displayed in the table, but the lower 32, 16, and 8 bits of each register are addressable. By hovering over any register, the user can see the values currently stored lower bits of each register. The stack pointer and its lower portions can be viewed in the register view as well.
 
-# Stack View
+# <a name="stackHeader"></a> Stack View
 The program stack can be viewed in the upper right-hand corner of the BCL window. 
 
 ### Stack View Tooltips ###
 
-# Status Flags
+# <a name="statusFlagsHeader"></a> Status Flags
 The status flags located below the register view indicate the result of the last instruction. The flags alternate between 1 and 0. 1 signifies the flag is set while 0 signifies the flag is not set.
 - SF: The sign flag is set to the most significant bit, or the sign bit, of the result. 0 indicates a positive value while 1 indicates a negative value. 
 - ZF: The zero flag is set to 1 if the result is 0. 
