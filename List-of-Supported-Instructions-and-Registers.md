@@ -1,6 +1,6 @@
 # Instructions Supported by Below C Level
 
-## Two Operand Instructions
+### Two Operand Instructions
     ADD  
     AND
     CMP
@@ -19,7 +19,7 @@
     TEST
     XOR
 
-## Single Operand Instructions
+### Single Operand Instructions
     CALL
     DEC
     IDIV
@@ -54,7 +54,7 @@
     SETNS
     SETS
 
-## Instructions with No Operands
+### Instructions with No Operands
     CLT
     RET
 
