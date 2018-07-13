@@ -1,9 +1,11 @@
 ### Two Operand Instructions
-ADD  
-AND
-*CMP
-*IMUL
-* *     LEA
+* ADD  
+* AND
+* CMP
+* IMUL
+
+
+LEA
 * *     MOV
 * *     MOVS
 * *     MOVZ
