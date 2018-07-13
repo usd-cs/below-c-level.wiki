@@ -1,5 +1,3 @@
-# Instructions Supported by Below C Level
-
 ### Two Operand Instructions
     ADD  
     AND
@@ -57,5 +55,3 @@
 ### Instructions with No Operands
     CLT
     RET
-
-# Registers
