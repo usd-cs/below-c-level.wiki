@@ -1,21 +1,21 @@
 ### Two Operand Instructions
-*     ADD  
-*     AND
-*     CMP
-*     IMUL
-*     LEA
-*     MOV
-*     MOVS
-*     MOVZ
-*     OR
-*     SAL
-*     SAR
-*     SHL
-*     SHR
-*     SRL
-*     SUB
-*     TEST
-*     XOR
+ADD  
+AND
+*CMP
+*IMUL
+* *     LEA
+* *     MOV
+* *     MOVS
+* *     MOVZ
+* *     OR
+* *     SAL
+* *     SAR
+* *     SHL
+* *     SHR
+* *     SRL
+* *     SUB
+* *     TEST
+* *     XOR
 
 ### Single Operand Instructions
     CALL
