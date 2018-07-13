@@ -1,7 +1,7 @@
 # Instructions Supported by Below C Level
 
 ## Two Operand Instructions
-ADD  
+    ADD  
     AND
     CMP
     IMUL
