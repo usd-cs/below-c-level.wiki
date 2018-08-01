@@ -1,5 +1,4 @@
 ### Two Operand Instructions 
-ADD
      ADD   
      AND
      CMP
